@@ -30,3 +30,4 @@ We can create two models. One would be "Pokemon" and one would be "Owned Pokemon
 - Biayang: Backend Lead
 - Ben: React & Functions
 - Emily: Design & React
+- Gaye: Presentation & Readme
